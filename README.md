@@ -61,7 +61,7 @@ npm run build
 
 ## CNBUY、俄语与 Telegram
 
-v1.7 只展示 [CNBUY](https://cnbuy.pro/)；其他代采平台出站路由返回 404。CNBUY 登录／注册页为 `https://cnbuy.pro/#/account`。通用源商品到 CNBUY 内部商品 ID 的映射尚未验证，所以详情引导先复制淘宝／微店／1688 原链接，再打开 CNBUY 粘贴查询，不能虚构商品深链。原商品与店铺链接、历史 QC 归属仍保留。
+购买入口连接俄罗斯站 [CNBUY](https://www.cnbuy.ru.com/)。1688 和微店按可信商品编号直达详情。淘宝及天猫使用原链接和链接代购表单。经本店核实的达人可在服务端将 FindCNQC 来源码映射到 CNBUY 推荐人 ID（`cnbuyCreatorInvites`），未匹配的来源只用于目录站统计。
 
 俄语包为 `public/locales-ru.js`，支持俄语浏览器初始识别与手动选择，已有语言／币种偏好优先。RUB 使用独立参考汇率与日期，显示和价格筛选采用一致换算；它是参考展示，不承诺以卢布结算。常见俄语分类关键词可搜索。
 
