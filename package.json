@@ -1,6 +1,6 @@
 {
   "name": "findcnqc",
-  "version": "2.1.0",
+  "version": "1.7.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,6 +8,7 @@
   },
   "scripts": {
     "build": "node bootstrap.mjs",
-    "start": "node bootstrap.mjs && node server.mjs"
+    "start": "node bootstrap.mjs && node server.mjs",
+    "test": "node bootstrap.mjs && node --test tests/*.test.mjs"
   }
 }
